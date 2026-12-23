@@ -1,0 +1,1 @@
+{"name": "ShinyDex National", "short_name": "ShinyDex", "start_url": "./", "display": "standalone", "background_color": "#020617", "theme_color": "#0f172a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
