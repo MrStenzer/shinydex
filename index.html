@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ShinyDex National Tracker v11</title>
+  <title>ShinyDex National Tracker</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -41,6 +41,7 @@
     .dark .poke-card.is-missing { background: #4c0519; }
     .text-slate-500 { color: #475569; }
     .dark .text-slate-500, .dark .text-slate-400 { color: #cbd5e1; }
+      .baron { display:inline-block; width:1.4em; height:1.4em; vertical-align:-0.35em; background:url(data:image/png;base64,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) center/contain no-repeat; }
   </style>
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icon.png">
@@ -58,19 +59,12 @@
         </div>
         <div>
           <h1 class="font-bold text-lg leading-tight">ShinyDex National Tracker</h1>
-          <p class="text-xs text-slate-500 dark:text-slate-400">Édition Locale Poképédia HOME · Sauvegarde automatique</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Sauvegarde automatique</p>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center gap-2">
         <!-- Sprite Source Toggle -->
-        <button id="btnSpriteSource" onclick="toggleSpriteSource()"
-          class="px-3 py-1.5 rounded-lg text-xs font-medium border border-indigo-300 dark:border-indigo-700 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 flex items-center gap-1.5"
-          title="Basculer entre les sprites Poképédia HOME (MD5 exact) et PokeAPI">
-          <i data-lucide="image" class="w-3.5 h-3.5"></i>
-          <span id="spriteSourceLabel">Sprites : Poképédia HOME</span>
-        </button>
-
         <!-- Compact Toggle -->
         <button id="btnCompact" onclick="toggleCompact()"
           class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 flex items-center gap-1.5">
@@ -206,7 +200,7 @@
           <button data-mode="national" onclick="setMode('national')" class="mode-tab px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 text-white">National (1025)</button>
           <button data-mode="regions" onclick="setMode('regions')" class="mode-tab px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Régions (58)</button>
           <button data-mode="formes" onclick="setMode('formes')" class="mode-tab px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Autres Formes (48 attrapées)</button>
-          <button data-mode="megas" onclick="setMode('megas')" class="mode-tab px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">👑 Mégas Barons (81)</button>
+          <button data-mode="megas" onclick="setMode('megas')" class="mode-tab px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300"><span class="baron" role="img" aria-label="Baron"></span> Mégas Barons (81)</button>
         </div>
 
         <button onclick="resetData()" class="text-xs text-rose-500 hover:underline flex items-center gap-1">
@@ -316,7 +310,7 @@
         <!-- Mega Baron Panel (only shown when viewing Mega tab) -->
         <div id="megaPanel" class="hidden rounded-2xl p-3.5 bg-amber-500/10 border border-amber-500/30 space-y-2.5">
           <div class="flex items-center justify-between">
-            <span class="text-sm font-bold text-amber-500">👑 Capturé en Méga Baron</span>
+            <span class="text-sm font-bold text-amber-500"><span class="baron" role="img" aria-label="Baron"></span> Capturé en Méga Baron</span>
             <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-semibold">
               <input id="megaBaronToggle" type="checkbox" onchange="saveMegaBaron()" class="w-4 h-4 accent-amber-500" />
               Oui / Non
@@ -471,17 +465,9 @@
       const f = isShiny ? file : file.replace('_chromatique', '');
       return { filename: f, urls: [isShiny ? item.img : pokepediaUrl(f), FALLBACK_SVG] };
     }
-    const apiId = item.apiId || item.num;
-    const pokeApiHome = isShiny
-      ? `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/${apiId}.png`
-      : `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/${apiId}.png`;
-    const pokeApiClassic = isShiny
-      ? `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/${apiId}.png`
-      : `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${apiId}.png`;
-    const baseHome = isShiny
-      ? `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/${item.num}.png`
-      : `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/${item.num}.png`;
-    return { filename, urls: usePokepedia ? [pkUrl, pokeApiHome, pokeApiClassic, FALLBACK_SVG] : [pokeApiHome, pokeApiClassic, pkUrl, FALLBACK_SVG] };
+    const dir = isShiny ? 'shiny/' : '';
+    const backup = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/${dir}${item.apiId || item.num}.png`;
+    return { filename, urls: [pkUrl, backup, FALLBACK_SVG] };
   }
 
   function handleImgError(img) {
@@ -571,7 +557,6 @@
   // 3. STATE & STORAGE
   // =========================================================================
   const STORAGE_KEY = 'shinydex_v9';
-  let usePokepedia = true;
   let isCompact = false;
   let currentMode = 'national';
   let modalList = [];
@@ -601,27 +586,17 @@
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved && saved.national) {
         state = saved;
-      } else {
-        const old = JSON.parse(localStorage.getItem('shinydex_v8') || localStorage.getItem('shinydex_v7') || localStorage.getItem('shinydex_v6') || localStorage.getItem('shinydex_v5') || localStorage.getItem('shinydex_pokepedia_edition_v3') || 'null');
-        if (old) migrate(old);
       }
     } catch (e) {}
   }
 
-  function migrate(old) {
-    for (const [key, o] of Object.entries(old.national || {})) {
-      const item = state.national[key];
-      if (!item) continue;
-      item.status = o.status;
-      for (const f of ['game', 'method', 'ball', 'date', 'notes']) if (o[f]) item[f] = o[f];
-    }
-    for (const k of ['regions', 'formes', 'megas']) {
-      for (const item of state[k]) {
-        const fixName = n => n.replace('Colimicus', 'Colimucus').replace('Taupikeur', 'Taupiqueur').replace('Carchacrock', 'Carchacrok').replace('Flagados de', 'Flagadoss de').replace('Métarmoph', 'Métamorph');
-        const o = (old[k] || []).find(x => fixName(x.name) === item.name);
+  function restoreBackup(backup) {
+    for (const k of ['national', 'regions', 'formes', 'megas']) {
+      const saved = Object.values(backup[k] || {});
+      for (const item of Object.values(state[k])) {
+        const o = saved.find(x => x.num === item.num && x.name === item.name);
         if (!o) continue;
-        for (const f of ['game', 'method', 'ball', 'date', 'notes']) if (o[f]) item[f] = o[f];
-        if (o.img || o.status === 'caught') item.status = o.status;
+        for (const f of ['status', 'game', 'method', 'ball', 'date', 'notes', 'megaBaron']) if (o[f] !== undefined) item[f] = o[f];
       }
     }
   }
@@ -664,13 +639,6 @@
     renderGrid();
   }
 
-  function toggleSpriteSource() {
-    usePokepedia = !usePokepedia;
-    document.getElementById('spriteSourceLabel').textContent = usePokepedia ? 'Sprites : Poképédia HOME' : 'Sprites : PokeAPI';
-    renderGrid();
-    if (!document.getElementById('modalBackdrop').classList.contains('hidden')) openModalAt(modalIndex);
-    showToast(usePokepedia ? 'Source : Poképédia HOME (MD5 exact)' : 'Source : PokeAPI GitHub');
-  }
 
   function toggleGamesAccordion() {
     const body = document.getElementById('gamesBody');
@@ -742,9 +710,9 @@
       el.textContent = natArr.filter(p => p.status === 'caught' && p.game === el.dataset.count).length;
     });
 
-    [['regions', 'Régions'], ['formes', 'Autres Formes'], ['megas', '👑 Mégas Barons']].forEach(([k, label]) => {
+    [['regions', 'Régions'], ['formes', 'Autres Formes'], ['megas', '<span class="baron" role="img" aria-label="Baron"></span> Mégas Barons']].forEach(([k, label]) => {
       const n = state[k].filter(p => p.status === 'caught').length;
-      document.querySelector(`[data-mode="${k}"]`).textContent = `${label} (${n}/${state[k].length})`;
+      document.querySelector(`[data-mode="${k}"]`).innerHTML = `${label} (${n}/${state[k].length})`;
     });
 
     // Gen bars
@@ -832,7 +800,7 @@
           ? 'border-slate-600/50 opacity-75'
           : 'border-rose-500/50 bg-rose-500/5';
       const megaBadge = (currentMode === 'national' && hasMega(item.num)) || item.megaBaron
-        ? `<span class="absolute top-1.5 right-1.5 text-[10px] px-1 rounded bg-amber-500/20 text-amber-400 font-bold">👑</span>` : '';
+        ? `<span class="absolute top-1.5 right-1.5 text-[10px] px-1 rounded bg-amber-500/20 text-amber-400 font-bold"><span class="baron" role="img" aria-label="Baron"></span></span>` : '';
       const statusDot = item.status === 'caught'
         ? 'bg-emerald-500' : item.status === 'lock' ? 'bg-slate-500' : 'bg-rose-500';
       const gameBadge = item.game
@@ -892,7 +860,7 @@
       tabsEl.classList.remove('hidden');
       tabsEl.innerHTML = `
         <button onclick="switchModalTab('base')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'base' ? 'bg-indigo-600 text-white' : 'bg-slate-200 dark:bg-slate-800'}">Forme de base</button>
-        ${relatedMegas.map((m, mi) => `<button onclick="switchModalTab('mega-${mi}')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'mega-' + mi ? 'bg-amber-500 text-slate-950' : 'bg-slate-200 dark:bg-slate-800'}">👑 ${m.name}</button>`).join('')}
+        ${relatedMegas.map((m, mi) => `<button onclick="switchModalTab('mega-${mi}')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'mega-' + mi ? 'bg-amber-500 text-slate-950' : 'bg-slate-200 dark:bg-slate-800'}"><span class="baron" role="img" aria-label="Baron"></span> ${m.name}</button>`).join('')}
       `;
     } else {
       tabsEl.classList.add('hidden');
@@ -936,7 +904,7 @@
     const relatedMegas = state.megas.filter(m => m.num === item.num);
     document.getElementById('modalTabs').innerHTML = `
       <button onclick="switchModalTab('base')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'base' ? 'bg-indigo-600 text-white' : 'bg-slate-200 dark:bg-slate-800'}">Forme de base</button>
-      ${relatedMegas.map((m, mi) => `<button onclick="switchModalTab('mega-${mi}')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'mega-' + mi ? 'bg-amber-500 text-slate-950' : 'bg-slate-200 dark:bg-slate-800'}">👑 ${m.name}</button>`).join('')}
+      ${relatedMegas.map((m, mi) => `<button onclick="switchModalTab('mega-${mi}')" class="px-3 py-1 rounded-lg text-xs font-semibold ${modalTab === 'mega-' + mi ? 'bg-amber-500 text-slate-950' : 'bg-slate-200 dark:bg-slate-800'}"><span class="baron" role="img" aria-label="Baron"></span> ${m.name}</button>`).join('')}
     `;
     updateModalSprite();
   }
@@ -1034,7 +1002,7 @@
       try {
         const parsed = JSON.parse(e.target.result);
         if (parsed.national) {
-          migrate(parsed);
+          restoreBackup(parsed);
           saveState();
           updateDashboard();
           renderGrid();
